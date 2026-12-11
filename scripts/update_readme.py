@@ -95,6 +95,8 @@ def language_shares(repos):
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=LANG_STALE_DAYS)
     size, count = {}, {}
     for repo in repos:
+        if repo["name"] == OWNER:
+            continue
         if dt.datetime.fromisoformat(repo["pushed_at"].replace("Z", "+00:00")) < cutoff:
             continue
         for lang, nbytes in gh(f"repos/{OWNER}/{repo['name']}/languages").items():
