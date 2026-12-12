@@ -28,23 +28,10 @@ engineers ship on, make it secure by default, and make it work with AI agents.
 | [macos](https://github.com/flyoverhead/macos) | Workstation as code, including Claude Code configuration | [![release](https://img.shields.io/github/v/tag/flyoverhead/macos?sort=semver&label=&color=blue)](https://github.com/flyoverhead/macos/releases) | [![ci](https://github.com/flyoverhead/macos/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/macos/actions/workflows/ci.yml) |
 | [keenetic](https://github.com/flyoverhead/keenetic) | Ansible role for Keenetic routers: Entware packages, xray TPROXY, PXE | [![release](https://img.shields.io/github/v/tag/flyoverhead/keenetic?sort=semver&label=&color=blue)](https://github.com/flyoverhead/keenetic/releases) | [![ci](https://github.com/flyoverhead/keenetic/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/keenetic/actions/workflows/ci.yml) |
 | [ansible-openwrt](https://github.com/flyoverhead/ansible-openwrt) | Ansible collection for OpenWrt: network, wireless, mesh, WireGuard, policy routing | [![release](https://img.shields.io/github/v/tag/flyoverhead/ansible-openwrt?sort=semver&label=&color=blue)](https://github.com/flyoverhead/ansible-openwrt/releases) | [![ci](https://github.com/flyoverhead/ansible-openwrt/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/ansible-openwrt/actions/workflows/ci.yml) |
-| [terraform-proxmox-compute](https://github.com/flyoverhead/terraform-proxmox-compute) | Config-driven Terraform module for Proxmox VE | — | — |
-| [devops-plugins](https://github.com/flyoverhead/devops-plugins) | Claude Code plugin marketplace: Ansible, Terraform and Go authoring; differential review, false-positive triage, variant analysis, Semgrep rules, regression hunting and proven bug patches | — | — |
-| [video-summary](https://github.com/flyoverhead/video-summary) | Claude Code plugin with agents that turns camera footage into a summary video | — | — |
+| [terraform-proxmox-compute](https://github.com/flyoverhead/terraform-proxmox-compute) | Config-driven Terraform module for Proxmox VE | — | [![ci](https://github.com/flyoverhead/terraform-proxmox-compute/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/terraform-proxmox-compute/actions/workflows/ci.yml) |
+| [devops-plugins](https://github.com/flyoverhead/devops-plugins) | Claude Code plugin marketplace: Ansible, Terraform and Go authoring; differential review, false-positive triage, variant analysis, Semgrep rules, regression hunting and proven bug patches | — | [![ci](https://github.com/flyoverhead/devops-plugins/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/devops-plugins/actions/workflows/ci.yml) |
+| [video-summary](https://github.com/flyoverhead/video-summary) | Claude Code plugin with agents that turns camera footage into a summary video | — | [![ci](https://github.com/flyoverhead/video-summary/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flyoverhead/video-summary/actions/workflows/ci.yml) |
 | [flyoverhead.github.io](https://github.com/flyoverhead/flyoverhead.github.io) | Personal site (Astro) | — | [![deploy](https://github.com/flyoverhead/flyoverhead.github.io/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/flyoverhead/flyoverhead.github.io/actions/workflows/deploy.yml) |
-
-## Latest releases
-
-<!-- RELEASES:START -->
-| Date | Project | Release | Highlights |
-|---|---|---|---|
-| 2026-12-11 | [hosting](https://github.com/flyoverhead/hosting) | [1.0.5](https://github.com/flyoverhead/hosting/releases/tag/1.0.5) | Molecule scenarios for every role (`extensions/molecule/`), run in GitHub Actions on the `ubuntu-24.04` runner |
-| 2026-12-11 | [keenetic](https://github.com/flyoverhead/keenetic) | [1.1.3](https://github.com/flyoverhead/keenetic/releases/tag/1.1.3) | Molecule scenarios `base`, `xray` and `pxe`, run in GitHub Actions on the `ubuntu-24.04-arm` runner |
-| 2026-12-11 | [macos](https://github.com/flyoverhead/macos) | [3.0.4](https://github.com/flyoverhead/macos/releases/tag/3.0.4) | Molecule scenarios for every role (`extensions/molecule/`), run in GitHub Actions on the `macos-15` and… |
-| 2026-12-11 | [k3s](https://github.com/flyoverhead/k3s) | [3.1.0](https://github.com/flyoverhead/k3s/releases/tag/3.1.0) | Molecule scenarios (`extensions/molecule/`), run in GitHub Actions |
-| 2026-12-11 | [docker](https://github.com/flyoverhead/docker) | [2.9.0](https://github.com/flyoverhead/docker/releases/tag/2.9.0) | Molecule scenarios for every role (`extensions/molecule/`), run in GitHub Actions |
-| 2026-12-11 | [server](https://github.com/flyoverhead/server) | [4.2.0](https://github.com/flyoverhead/server/releases/tag/4.2.0) | Molecule scenarios for every role (`extensions/molecule/`), run in GitHub Actions on Debian 12, Debian 13… |
-<!-- RELEASES:END -->
 
 ## Languages
 
@@ -53,7 +40,7 @@ engineers ship on, make it secure by default, and make it work with AI agents.
   <img alt="Most used languages across public repositories" src="assets/languages-light.svg">
 </picture>
 
-<sub>Public, non-fork repositories pushed in the last year; share blends code size and repository count. Releases and languages refresh daily.</sub>
+<sub>Public, non-fork repositories pushed in the last year; share blends code size and repository count. Refreshed daily.</sub>
 
 Stack: Terraform / OpenTofu · Ansible · Kubernetes · Helm · Flux · GitLab CI · HashiCorp Vault ·
 cosign · Go · Python · OpenStack · VMware · AWS · Prometheus / Grafana · Semgrep / CodeQL · Claude Code · MCP

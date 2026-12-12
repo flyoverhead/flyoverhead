@@ -1,27 +1,21 @@
 #!/usr/bin/env python3
-"""Regenerate the dynamic parts of the profile README.
+"""Render assets/languages-{light,dark}.svg for the profile README.
 
-Writes the latest-releases block between <!-- RELEASES:START/END --> markers
-and renders assets/languages-{light,dark}.svg. Reads public data only, through
-the `gh` CLI (GH_TOKEN in CI, the local login otherwise).
+Reads public data only, through the `gh` CLI (GH_TOKEN in CI, the local login
+otherwise).
 """
 
 import datetime as dt
 import json
 import os
-import re
 import subprocess
-import sys
 from html import escape
 from pathlib import Path
 
 OWNER = "flyoverhead"
 ROOT = Path(__file__).resolve().parent.parent
-README = ROOT / "README.md"
 ASSETS = ROOT / "assets"
 
-RELEASES_LIMIT = 6
-SUMMARY_MAX = 110
 LANG_TOP = 8
 LANG_STALE_DAYS = 365
 # Same blend as github-readme-stats size_weight/count_weight: bytes alone would
@@ -60,35 +54,6 @@ def gh(path):
 def public_repos():
     repos = gh(f"users/{OWNER}/repos?type=owner&per_page=100")
     return [r for r in repos if not (r["fork"] or r["private"] or r["archived"])]
-
-
-def summarize(body):
-    for block in re.split(r"\n(?=- )", body or ""):
-        if block.startswith("- "):
-            text = " ".join(block[2:].split())
-            text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
-            sentence = re.split(r"(?<=[.:;])\s", text, maxsplit=1)[0].rstrip(".:;")
-            if len(sentence) > SUMMARY_MAX:
-                sentence = sentence[: SUMMARY_MAX - 1].rsplit(" ", 1)[0] + "…"
-            return sentence.replace("|", "\\|")
-    return ""
-
-
-def releases_block(repos):
-    rows = []
-    for repo in repos:
-        for rel in gh(f"repos/{OWNER}/{repo['name']}/releases?per_page=5"):
-            if rel["draft"] or rel["prerelease"] or not rel["published_at"]:
-                continue
-            rows.append((rel["published_at"], repo, rel))
-    rows.sort(key=lambda row: row[0], reverse=True)
-    lines = ["| Date | Project | Release | Highlights |", "|---|---|---|---|"]
-    for published, repo, rel in rows[:RELEASES_LIMIT]:
-        lines.append(
-            f"| {published[:10]} | [{repo['name']}]({repo['html_url']}) "
-            f"| [{rel['tag_name']}]({rel['html_url']}) | {summarize(rel['body'])} |"
-        )
-    return "\n".join(lines)
 
 
 def language_shares(repos):
@@ -148,18 +113,8 @@ def languages_svg(shares, theme):
     return "\n".join(parts) + "\n"
 
 
-def replace_block(text, name, content):
-    pattern = re.compile(
-        rf"(<!-- {name}:START -->\n).*?(<!-- {name}:END -->)", re.DOTALL
-    )
-    if not pattern.search(text):
-        sys.exit(f"README.md has no {name} markers")
-    return pattern.sub(lambda m: m.group(1) + content + "\n" + m.group(2), text)
-
-
 def main():
     repos = public_repos()
-    README.write_text(replace_block(README.read_text(), "RELEASES", releases_block(repos)))
     ASSETS.mkdir(exist_ok=True)
     shares = language_shares(repos)
     for theme in THEMES:
