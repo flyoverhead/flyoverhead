@@ -4,12 +4,12 @@
 <clipPath id="r"><rect x="0" y="44" width="480" height="10" rx="5"/></clipPath>
 <rect x="0" y="44" width="480" height="10" rx="5" fill="#262c36"/>
 <g clip-path="url(#r)">
-<rect x="0.00" y="44" width="216.16" height="10" fill="#3572A5"/>
-<rect x="215.66" y="44" width="125.19" height="10" fill="#89e051"/>
-<rect x="340.34" y="44" width="66.34" height="10" fill="#a52a22"/>
+<rect x="0.00" y="44" width="216.18" height="10" fill="#3572A5"/>
+<rect x="215.68" y="44" width="125.17" height="10" fill="#89e051"/>
+<rect x="340.35" y="44" width="66.34" height="10" fill="#a52a22"/>
 <rect x="406.19" y="44" width="33.68" height="10" fill="#844FBA"/>
-<rect x="439.36" y="44" width="17.52" height="10" fill="#3178c6"/>
-<rect x="456.38" y="44" width="11.28" height="10" fill="#ff5a03"/>
+<rect x="439.37" y="44" width="17.52" height="10" fill="#3178c6"/>
+<rect x="456.39" y="44" width="11.28" height="10" fill="#ff5a03"/>
 <rect x="467.17" y="44" width="10.27" height="10" fill="#00ADD8"/>
 <rect x="476.94" y="44" width="3.56" height="10" fill="#00ADD8"/>
 </g>

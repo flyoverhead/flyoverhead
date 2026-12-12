@@ -29,19 +29,19 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Regenerate releases and languages
+      - name: Render languages card
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_readme.py
 
       - name: Commit changes
         run: |
-          git add README.md assets/
+          git add assets/
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore(readme): refresh releases and languages'
+          git commit -m 'chore(readme): refresh languages card'
           git push
