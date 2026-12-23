@@ -4,25 +4,25 @@
 <clipPath id="r"><rect x="0" y="44" width="480" height="10" rx="5"/></clipPath>
 <rect x="0" y="44" width="480" height="10" rx="5" fill="#262c36"/>
 <g clip-path="url(#r)">
-<rect x="0.00" y="44" width="222.87" height="10" fill="#3572A5"/>
-<rect x="222.37" y="44" width="122.02" height="10" fill="#89e051"/>
-<rect x="343.88" y="44" width="64.67" height="10" fill="#a52a22"/>
-<rect x="408.06" y="44" width="32.84" height="10" fill="#844FBA"/>
-<rect x="440.39" y="44" width="17.09" height="10" fill="#3178c6"/>
-<rect x="456.98" y="44" width="11.01" height="10" fill="#ff5a03"/>
-<rect x="467.49" y="44" width="10.02" height="10" fill="#00ADD8"/>
-<rect x="477.01" y="44" width="3.49" height="10" fill="#00ADD8"/>
+<rect x="0.00" y="44" width="225.32" height="10" fill="#3572A5"/>
+<rect x="224.82" y="44" width="120.84" height="10" fill="#89e051"/>
+<rect x="345.16" y="44" width="64.10" height="10" fill="#a52a22"/>
+<rect x="408.75" y="44" width="32.52" height="10" fill="#844FBA"/>
+<rect x="440.78" y="44" width="16.93" height="10" fill="#3178c6"/>
+<rect x="457.21" y="44" width="10.91" height="10" fill="#ff5a03"/>
+<rect x="467.62" y="44" width="9.93" height="10" fill="#00ADD8"/>
+<rect x="477.04" y="44" width="3.46" height="10" fill="#00ADD8"/>
 </g>
 <circle cx="5.0" cy="78" r="5" fill="#3572A5"/>
-<text x="16.0" y="82" font-size="13" fill="#f0f6fc">Python<tspan fill="#9198a1"> 46.3% · 7 repos</tspan></text>
+<text x="16.0" y="82" font-size="13" fill="#f0f6fc">Python<tspan fill="#9198a1"> 46.8% · 7 repos</tspan></text>
 <circle cx="245.0" cy="78" r="5" fill="#89e051"/>
-<text x="256.0" y="82" font-size="13" fill="#f0f6fc">Shell<tspan fill="#9198a1"> 25.3% · 7 repos</tspan></text>
+<text x="256.0" y="82" font-size="13" fill="#f0f6fc">Shell<tspan fill="#9198a1"> 25.1% · 7 repos</tspan></text>
 <circle cx="5.0" cy="102" r="5" fill="#a52a22"/>
-<text x="16.0" y="106" font-size="13" fill="#f0f6fc">Jinja<tspan fill="#9198a1"> 13.4% · 6 repos</tspan></text>
+<text x="16.0" y="106" font-size="13" fill="#f0f6fc">Jinja<tspan fill="#9198a1"> 13.2% · 6 repos</tspan></text>
 <circle cx="245.0" cy="102" r="5" fill="#844FBA"/>
 <text x="256.0" y="106" font-size="13" fill="#f0f6fc">HCL<tspan fill="#9198a1"> 6.7% · 3 repos</tspan></text>
 <circle cx="5.0" cy="126" r="5" fill="#3178c6"/>
-<text x="16.0" y="130" font-size="13" fill="#f0f6fc">TypeScript<tspan fill="#9198a1"> 3.5% · 2 repos</tspan></text>
+<text x="16.0" y="130" font-size="13" fill="#f0f6fc">TypeScript<tspan fill="#9198a1"> 3.4% · 2 repos</tspan></text>
 <circle cx="245.0" cy="126" r="5" fill="#ff5a03"/>
 <text x="256.0" y="130" font-size="13" fill="#f0f6fc">Astro<tspan fill="#9198a1"> 2.2% · 1 repo</tspan></text>
 <circle cx="5.0" cy="150" r="5" fill="#00ADD8"/>
